@@ -4,10 +4,10 @@ A Python command line tool that turns a short request in Excel into a formatted 
 
 ## About this repository
 
-The original tool was my project during a summer internship in 2025. This is a version for my portfolio:
+The original code is my own work from a summer internship in 2025. This is a version for my portfolio:
 
 - **No company data.** The original read internal workbooks that followed a company-specific layout. Those files are not included, and neither is the original commit history. All companies and figures in the demo are fictional.
-- **Cleaned up** with the help of an AI assistant (Claude): unused code and debug output removed, code split into modules, demo mode and tests added.
+- **Cleaned up by an AI assistant (Claude):** unused code and debug output removed, code split into modules, documentation, demo mode and tests added.
 
 ## My contribution (Midas Pavia Dominguez)
 
