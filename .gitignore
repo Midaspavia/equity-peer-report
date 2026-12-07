@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.idea/
+.DS_Store
+# never commit workbooks or API credentials
+excel_data/
+sample_data/
+*.xlsx
+*.config.json
+.env
